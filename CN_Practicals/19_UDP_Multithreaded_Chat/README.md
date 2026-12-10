@@ -1,0 +1,2 @@
+# 19 — UDP multithreaded chat (Java)
+`javac UDPChat.java`. Run `java UDPChat` in two terminals. Terminal 1 input `8080 8081`; terminal 2 input `8081 8080`. For two hosts use `java UDPChat PEER_IP`. Type messages in either terminal; type `exit` on each side to close locally. Main thread sends, daemon thread receives. Closing the socket unblocks receive. No connection, reliability or peer exit notification. Limit messages to 1024 UTF-8 bytes. Wireshark: `udp.port == 8080 || udp.port == 8081`, Follow UDP Stream.

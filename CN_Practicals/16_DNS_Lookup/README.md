@@ -1,0 +1,2 @@
+# 16 — DNS lookup (Java)
+`javac DNSLookup.java && java DNSLookup`. Try localhost, dns.google, or 8.8.8.8. `InetAddress.getByName()` resolves a name or numeric IP; `getHostAddress()` prints the IP; `getCanonicalHostName()` attempts reverse resolution. If no hostname can be resolved, Java may return the numeric address. Actual answers depend on resolver/cache. Input hostname, not complete URL. Wireshark filter `dns`; cached or encrypted lookups may not appear. DNS uses UDP/TCP port 53.
